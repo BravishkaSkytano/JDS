@@ -1,6 +1,6 @@
 
 ```space-lua
-family = {}
+home = {}
 
 -- Widget links open pages through editor.navigate, so they work wherever the space is served
 local function go(ref)
