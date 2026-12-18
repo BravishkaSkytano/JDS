@@ -31,11 +31,8 @@ ${query[[
 # Recently modified pages
 ${query[[
   from p = index.contentPages()
-  order by p.lastModified
-  select {
-    Name = markdown.link(p.name),
-    Modified = p.lastModified
-  }
+  order by p.lastModified desc
+  select templates.fullPageItem(p)
 ]]}
 
 # Aspiring pages
