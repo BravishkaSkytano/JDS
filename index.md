@@ -37,3 +37,9 @@ ${query[[
     Modified = p.lastModified
   }
 ]]}
+
+# Aspiring pages
+${query[[
+  from t = index.aspiringPages()
+  select { target = t.name, linkedFrom = t.page }
+]]}
