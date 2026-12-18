@@ -1,5 +1,11 @@
 Welcome to your personal space. This page serves purely as a starting point. Feel free to replace it completely or adjust it to your needs. This space is yours.
 
+${query[[
+  from e = index.items "event"
+  order by e.date
+  select e
+]]}
+
 # Recent quick notes
 ${widgets.commandButton("Create quick note", "Quick Note")}
 
