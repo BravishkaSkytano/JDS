@@ -9,126 +9,7 @@ local function go(ref)
   end
 end
 
-local function avatar(handle)
-  return dom.span {
-    class = "hom-avatar hom-" .. handle,
-    handle:sub(1, 1):upper(),
-  }
-end
-
--- The fridge door: a note with everyone’s faces, and one saying what’s for dinner tonight
-function family.header()
-  local handles = query[[
-    from p = index.contentPages "person"
-    order by p.name
-    select p.handle
-  ]]
-  local faces = {}
-  for _, handle in ipairs(handles) do
-    table.insert(faces, avatar(handle))
-  end
-  local today = os.date "%a"
-  local meals = query[[
-    from m = index.items "meal"
-    where m.day == today
-    select m
-  ]]
-  local tonight = meals[1]
-  return widget.htmlBlock(dom.div {
-    class = "fam fam-header",
-    dom.div {
-      class = "fam-note fam-title",
-      dom.h1 { "The Bakers" },
-      dom.p { "Meals, shopping, chores and plans." },
-      dom.div {
-        class = "fam-faces",
-        table.unpack(faces),
-      },
-    },
-    tonight and dom.div {
-      class = "fam-note fam-tonight",
-      dom.span { "Tonight" },
-      dom.strong { tonight.name },
-      dom.span { "cooking: ", tonight.cook },
-    } or nil,
-  })
-end
-
-local DAYS = {
-  Mon = 1,
-  Tue = 2,
-  Wed = 3,
-  Thu = 4,
-  Fri = 5,
-  Sat = 6,
-  Sun = 7,
-}
-
-function family.meals()
-  local meals = query[[
-    from m = index.items "meal"
-    select m
-  ]]
-  table.sort(meals, function(a, b)
-    return DAYS[a.day] < DAYS[b.day]
-  end)
-  local today = os.date "%a"
-  local cards = {}
-  for _, m in ipairs(meals) do
-    table.insert(cards, dom.div {
-      class = m.day == today and "fam-meal fam-today" or "fam-meal",
-      dom.div { class = "fam-day", m.day },
-      dom.div { class = "fam-dish", m.name },
-      dom.div { class = "fam-cook", m.cook },
-    })
-  end
-  return widget.htmlBlock(dom.div {
-    class = "fam fam-meals",
-    table.unpack(cards),
-  })
-end
-
-function family.chores()
-  local people = query[[
-    from p = index.contentPages "person"
-    order by p.name
-    select p
-  ]]
-  local chores = query[[
-    from t = index.tasks()
-    where t.page == "Chores" and not t.done
-    select t
-  ]]
-  local rows = {}
-  for _, p in ipairs(people) do
-    local mine = {}
-    for _, t in ipairs(chores) do
-      if t.text:find("@" .. p.handle, 1, true) then
-        if #mine > 0 then
-          table.insert(mine, ", ")
-        end
-        table.insert(mine, dom.a {
-          onclick = go(t.ref),
-          (t.text:gsub("@%w+ ", "")),
-        })
-      end
-    end
-    if #mine == 0 then
-      mine = { "all done ✓" }
-    end
-    table.insert(rows, dom.div {
-      class = "fam-chore",
-      avatar(p.handle),
-      dom.span { table.unpack(mine) },
-    })
-  end
-  return widget.htmlBlock(dom.div {
-    class = "fam fam-chores",
-    table.unpack(rows),
-  })
-end
-
-function family.events()
+function home.events()
   local events = query[[
     from e = index.items "event"
     order by e.date
@@ -144,9 +25,9 @@ function family.events()
       hour = 12,
     }
     table.insert(rows, dom.div {
-      class = "fam-event",
+      class = "home-event",
       dom.div {
-        class = "fam-date",
+        class = "home-date",
         dom.span { os.date("%b", time) },
         dom.strong { tostring(tonumber(d)) },
       },
@@ -154,7 +35,7 @@ function family.events()
     })
   end
   return widget.htmlBlock(dom.div {
-    class = "fam fam-events",
+    class = "home home-events",
     table.unpack(rows),
   })
 end
@@ -162,26 +43,24 @@ end
 
 ```space-style
 /* Let the home widgets sit on the page without the usual widget frame */
-.sb-lua-directive-block:has(.fam) {
+.sb-lua-directive-block:has(.home) {
   border: none !important;
   background: none !important;
 }
 
 /* Notes on the fridge: cards on a faint wash of the accent */
-.fam {
-  --fam-card: var(--ui-accent-surface-color);
+.home {
+  --home-card: var(--ui-accent-surface-color);
 }
-.fam-note,
-.fam-meal,
-.fam-chores,
-.fam-events {
+.home-note,
+.home-events {
   border: 1px solid var(--ui-surface-border-color);
   border-radius: 12px;
-  background: var(--fam-card);
+  background: var(--home-card);
 }
 
 /* The header: a title note and tonight’s dinner */
-.fam-header {
+.home-header {
   display: flex;
   align-items: stretch;
   gap: 10px;
