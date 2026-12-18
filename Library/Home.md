@@ -11,7 +11,7 @@ end
 
 local function avatar(handle)
   return dom.span {
-    class = "fam-avatar fam-" .. handle,
+    class = "hom-avatar hom-" .. handle,
     handle:sub(1, 1):upper(),
   }
 end
