@@ -42,3 +42,5 @@ ${query[[
   from t = index.aspiringPages()
   select { target = t.name, linkedFrom = t.page }
 ]]}
+
+# Tags
