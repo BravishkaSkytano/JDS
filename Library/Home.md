@@ -36,7 +36,7 @@ function home.tiles()
     from p = index.contentPages "book"
     select p
   ]]
-  local reading, finished = "–", 0
+  local reading, finished, wantToRead, abandoned = "–", 0, 0, 0
   for _, b in ipairs(books) do
     if b.status == "reading" then
       reading = b.name
@@ -44,6 +44,12 @@ function home.tiles()
     if b.status == "finished" then
       finished = finished + 1
     end
+	if b.status == "to read" then
+	  wantToRead = wantToRead + 1
+	end
+	if b.status == "abandoned" then
+	  abandoned = abandoned + 1
+	end
   end
   local openTasks = query[[
     from t = index.tasks()
@@ -53,11 +59,19 @@ function home.tiles()
     from p = index.pages "journal"
     order by p.name desc
   ]]
+  local quickNotes = query[[
+    from p = index.pages ""
+	where p.name:startsWith("Inbox/")
+    order by p.name desc
+  ]]
   return widget.htmlBlock(dom.div {
     class = "home home-tiles",
     tile(#openTasks, "open tasks", "index"),
-    tile(finished, "books finished", "Reading List"),
     tile(#journalDays, "journal days", journalDays[1].name),
+    tile(#quickNotes, "quick notes", quickNotes[1].name),
+    tile(finished, "books finished", "Reading List"),
+	tile(wantToRead, "want to read", "Reading List"),
+	tile(abandoned, "abandoned", "Reading List"),
     dom.a {
       class = "home-tile home-tile-wide",
       onclick = go(reading),
