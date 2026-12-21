@@ -49,14 +49,6 @@ ${query[[
   select templates.taskItem(t)
 ]]}
 
-# Quick notes
-
-${query[[
-  from p = index.subPages("Inbox")
-  order by p.lastModified desc
-  limit 10 select templates.fullPageItem(p)
-]]}
-
 # Recently modified pages
 ${query[[
   from p = index.contentPages()
