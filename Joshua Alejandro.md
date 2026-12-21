@@ -1,4 +1,4 @@
 ---
-tags: pe
+tags: person
 aliases: [Joshua, Kid]
 ---
