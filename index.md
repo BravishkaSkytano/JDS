@@ -49,8 +49,7 @@ ${query[[
   select templates.taskItem(t)
 ]]}
 
-# Recent quick notes
-${widgets.commandButton("Create quick note", "Quick Note")}
+# Quick notes
 
 ${query[[
   from p = index.subPages("Inbox")
