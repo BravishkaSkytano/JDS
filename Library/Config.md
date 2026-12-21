@@ -9,6 +9,33 @@ Anything you add to the block below is yours, edit freely.
 -- boot: true
 -- Add custom configuration here, e.g.:
 -- config.set("shortWikiLinks", false)
+
+-- Each page tagged #book, #idea or #person gets its icon wherever it’s listed or linked.
+-- The schema turns a book’s frontmatter into a form with a status picker and a rating.
+tag.define {
+  name = "book",
+  tagPage = "Reading List",
+  icon = "book",
+  schema = {
+    type = "object",
+    properties = {
+      author = schema.string(),
+      status = schema.enum { "to read", "reading", "finished" },
+      rating = schema.nullable "number",
+    },
+  },
+}
+
+tag.define {
+  name = "idea",
+  tagPage = "Ideas",
+  icon = "lightbulb",
+}
+
+tag.define {
+  name = "person",
+  icon = "user",
+}
 ```
 
 ## Managed by the Workbench
