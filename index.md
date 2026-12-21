@@ -49,16 +49,16 @@ ${query[[
   select templates.taskItem(t)
 ]]}
 
+# Aspiring pages
+${query[[
+  from t = index.aspiringPages()
+  select { target = t.name, linkedFrom = t.page }
+]]}
+
 # Recently modified pages
 ${query[[
   from p = index.contentPages()
   order by p.lastModified desc
   select templates.fullPageItem(p)
-]]}
-
-# Aspiring pages
-${query[[
-  from t = index.aspiringPages()
-  select { target = t.name, linkedFrom = t.page }
 ]]}
 
