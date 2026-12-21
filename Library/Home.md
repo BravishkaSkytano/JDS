@@ -36,14 +36,11 @@ function home.tiles()
     from p = index.contentPages "book"
     select p
   ]]
-  local reading, tbr, finished = "–", 0
+  local reading, finished = "–", 0
   for _, b in ipairs(books) do
     if b.status == "reading" then
       reading = b.name
     end
-	if b.status == "tbr" then
-	  tbr = tbr + 1
-	end
     if b.status == "finished" then
       finished = finished + 1
     end
@@ -60,7 +57,6 @@ function home.tiles()
     class = "home home-tiles",
     tile(#openTasks, "open tasks", "index"),
     tile(finished, "books finished", "Reading List"),
-    tile(tbr, "books to read", "Reading List"),
     tile(#journalDays, "journal days", journalDays[1].name),
     dom.a {
       class = "home-tile home-tile-wide",
