@@ -1,4 +1,6 @@
+Sam’s home page: a greeting and a few numbers about his space. The buttons for the things he does every day are built-in command buttons, right on [[index]].
 
+# Implementation
 ```space-lua
 home = {}
 
@@ -9,38 +11,64 @@ local function go(ref)
   end
 end
 
-function home.events()
-  local events = query[[
-    from e = index.items "event"
-    order by e.date
-    select e
-  ]]
-  local rows = {}
-  for _, e in ipairs(events) do
-    local y, m, d = e.date:match "(%d+)-(%d+)-(%d+)"
-    local time = os.time {
-      year = tonumber(y),
-      month = tonumber(m),
-      day = tonumber(d),
-      hour = 12,
-    }
-    table.insert(rows, dom.div {
-      class = "home-event",
-      dom.div {
-        class = "home-date",
-        dom.span { os.date("%b", time) },
-        dom.strong { tostring(tonumber(d)) },
-      },
-      dom.span { e.name },
-    })
-  end
+function home.greeting(name)
+  local hour = tonumber(os.date "%H")
+  local part = hour < 12 and "morning" or hour < 18 and "afternoon" or "evening"
+  local date = os.date "%A" .. " " .. tonumber(os.date "%d") .. " " .. os.date "%B"
   return widget.htmlBlock(dom.div {
-    class = "home home-events",
-    table.unpack(rows),
+    class = "home home-greeting",
+    dom.h1 { "Good " .. part .. ", " .. name },
+    dom.p { date },
+  })
+end
+
+local function tile(value, label, page)
+  return dom.a {
+    class = "home-tile",
+    onclick = go(page),
+    dom.strong { tostring(value) },
+    dom.span { label },
+  }
+end
+
+function home.tiles()
+  local books = query[[
+    from p = index.contentPages "book"
+    select p
+  ]]
+  local reading, finished = "–", 0
+  for _, b in ipairs(books) do
+    if b.status == "reading" then
+      reading = b.name
+    end
+    if b.status == "finished" then
+      finished = finished + 1
+    end
+  end
+  local openTasks = query[[
+    from t = index.tasks()
+    where not t.done
+  ]]
+  local journalDays = query[[
+    from p = index.pages "journal"
+    order by p.name desc
+  ]]
+  return widget.htmlBlock(dom.div {
+    class = "home home-tiles",
+    tile(#openTasks, "open tasks", "index"),
+    tile(finished, "books finished", "Reading List"),
+    tile(#journalDays, "journal days", journalDays[1].name),
+    dom.a {
+      class = "home-tile home-tile-wide",
+      onclick = go(reading),
+      dom.span { "Reading now" },
+      dom.em { reading },
+    },
   })
 end
 ```
 
+# Style
 ```space-style
 /* Let the home widgets sit on the page without the usual widget frame */
 .sb-lua-directive-block:has(.home) {
@@ -48,48 +76,75 @@ end
   background: none !important;
 }
 
-/* Notes on the fridge: cards on a faint wash of the accent */
-.home {
-  --home-card: var(--ui-accent-surface-color);
+/* Greeting and date */
+.home-greeting h1 {
+  font-size: 2em;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0.2em 0 0;
 }
-.home-note,
-.home-events {
-  border: 1px solid var(--ui-surface-border-color);
-  border-radius: 12px;
-  background: var(--home-card);
+.home-greeting p {
+  margin: 0.1em 0 0;
+  color: var(--subtle-color);
 }
 
-/* Chores and plans, each on one card */
-.fam-events {
+/* Stat tiles, with a wide “Reading now” tile below them */
+.home-tiles {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px 16px;
-  padding: 14px 16px;
-  font-size: 0.9em;
-}
-.fam-event {
-  display: flex;
-  align-items: center;
+  grid-template-columns: repeat(3, 1fr);
   gap: 10px;
 }
-.fam-date {
+.home-tile {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  flex: none;
-  width: 44px;
-  padding: 4px 0;
-  border-radius: 8px;
+  gap: 4px;
+  padding: 14px 16px;
+  border: 1px solid var(--ui-surface-border-color);
+  border-radius: 12px;
+  background: var(--ui-accent-surface-color);
+  color: var(--root-color) !important;
+  text-decoration: none !important;
+  cursor: pointer;
+}
+.home-tile:hover {
+  border-color: var(--tone-accent-soft);
   background: var(--tone-accent-soft);
-  line-height: 1.1;
 }
-.fam-date > span {
-  font-size: 11px;
-  font-weight: 600;
-  color: var(--ui-accent-text-color);
-}
-.fam-date > strong {
-  font-size: 1.15em;
+.home-tile strong {
+  font-size: 1.9em;
   font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--ui-accent-text-color);
+  font-variant-numeric: tabular-nums;
+}
+.home-tile > span {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--subtle-color);
+}
+.home-tile-wide {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 10px;
+  border-color: transparent;
+  background: var(--ui-accent-color);
+}
+.home-tile-wide:hover {
+  border-color: transparent;
+  background: var(--ui-accent-strong-color);
+}
+.home-tile-wide > span,
+.home-tile-wide > em {
+  color: var(--ui-accent-contrast-color) !important;
+}
+.home-tile-wide > span {
+  opacity: 0.8;
+}
+.home-tile-wide em {
+  font-size: 1.05em;
+  font-style: normal;
+  font-weight: 600;
 }
 ```
