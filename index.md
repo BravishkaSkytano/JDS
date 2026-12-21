@@ -42,5 +42,3 @@ ${query[[
   select { target = t.name, linkedFrom = t.page }
 ]]}
 
-# Tags
-
