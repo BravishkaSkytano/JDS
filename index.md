@@ -5,23 +5,6 @@ ${widgets.commandButton("Quick note", "Quick Note")} ${widgets.commandButton("To
 
 ${home.tiles()}
 
-${query[[
-  from p = index.contentPages()
-  where type(p.name) == "string" and p.name:startsWith("Inbox/")
-  select {
-    name = markdown.link(p.name),
-    size = p.size,
-    contentType = p.contentType,
-    created = p.created,
-    lastModified = p.lastModified,
-    perm = p.perm,
-    tags = p.tags,
-    aliases = p.aliases,
-    pageDecoration = p.pageDecoration,
-    ["pageDecoration.icon"] = (p.pageDecoration and p.pageDecoration.icon),
-    date = p.date
-  }
-]]}
 # Journal
 ${query[[
   from p = index.pages "journal"
