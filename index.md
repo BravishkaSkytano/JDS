@@ -1,4 +1,57 @@
-Welcome to your personal space. This page serves purely as a starting point. Feel free to replace it completely or adjust it to your needs. This space is yours.
+
+${home.greeting "Yoela"}
+
+${widgets.commandButton("Quick note", "Quick Note")} ${widgets.commandButton("Today’s journal", "Journal: Today")}
+
+${home.tiles()}
+
+# Journal
+${query[[
+  from p = index.pages "journal"
+  order by p.name desc
+  limit 5
+  select templates.pageItem(p)
+]]}
+
+# Projects
+${query[[
+  from p = index.contentPages "project"
+  order by p.name
+  select templates.pageItem(p)
+]]}
+
+# Lists
+${query[[
+  from p = index.contentPages "list"
+  order by p.name
+  select templates.pageItem(p)
+]]}
+
+# [[Money]]
+My [[Monthly Budget|monthly budget]] and [[Emergency Fund|emergency fund]] are linked worksheets: change a number on one page and see the others recalculate.
+
+# People
+${query[[
+  from p = index.contentPages "person"
+  order by p.name select templates.pageItem(p)
+]]}
+
+# [[Ideas]]
+${query[[
+  from p = index.contentPages "idea"
+  order by p.name
+  select templates.pageItem(p)
+]]}
+
+# Up next
+${query[[
+  from t = index.tasks()
+  where not t.done
+  order by t.page desc
+  limit 3
+  select templates.taskItem(t)
+]]}
+
 
 # Recent quick notes
 ${widgets.commandButton("Create quick note", "Quick Note")}
