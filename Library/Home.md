@@ -41,12 +41,12 @@ function home.tiles()
     if b.status == "reading" then
       reading = b.name
     end
-    if b.status == "finished" then
-      finished = finished + 1
-    end
 	if b.status == "tbr" then
 	  tbr = tbr + 1
 	end
+    if b.status == "finished" then
+      finished = finished + 1
+    end
   end
   local openTasks = query[[
     from t = index.tasks()
