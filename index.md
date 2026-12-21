@@ -27,7 +27,7 @@ ${query[[
   select templates.pageItem(p)
 ]]}
 
-# [[Money]]
+# [[Library/Money]]
 My [[Monthly Budget|monthly budget]] and [[Emergency Fund|emergency fund]] are linked worksheets: change a number on one page and see the others recalculate.
 
 # People
