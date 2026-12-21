@@ -45,8 +45,8 @@ The block below is maintained by the ${widgets.commandButton("Configuration", "C
 -- managed-by: configuration-manager
 -- boot: true
 config.set("workbench.pinnedTags", {"page", "task", "journal"})
-config.set("theme", "Library/silverbulletmd/Themes/Paper/Night")
 config.set("linkWriteFormat", "shortest")
+config.set("theme", "Library/silverbulletmd/Themes/Paper/Light")
 ```
 
 ```space-lua
