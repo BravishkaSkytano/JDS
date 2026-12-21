@@ -43,7 +43,7 @@ ${query[[
   select templates.pageItem(p)
 ]]}
 
-# Up next
+# Tasks
 ${query[[
   from t = index.tasks()
   where not t.done
@@ -52,7 +52,6 @@ ${query[[
   select templates.taskItem(t)
 ]]}
 
-
 # Recent quick notes
 ${widgets.commandButton("Create quick note", "Quick Note")}
 
@@ -60,25 +59,6 @@ ${query[[
   from p = index.subPages("Inbox")
   order by p.lastModified desc
   limit 10 select templates.fullPageItem(p)
-]]}
-
-# Recent journal entries
-${widgets.commandButton("Today's entry", "Journal: Today")}
-
-${query[[
-  from j = index.contentPages("journal")
-  order by j.date desc
-  limit 14
-  select templates.pageItem(j)
-]]}
-
-# Recent incomplete tasks
-${query[[
-  from t = index.tasks()
-  where not t.done
-  order by t.pageLastModified
-  desc limit 10
-  select templates.taskItem(t)
 ]]}
 
 # Recently modified pages
