@@ -5,6 +5,7 @@ ${widgets.commandButton("Quick note", "Quick Note")} ${widgets.commandButton("To
 
 ${home.tiles()}
 
+
 # Journal
 ${query[[
   from p = index.pages "journal"
