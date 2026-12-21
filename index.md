@@ -1,7 +1,5 @@
 Welcome to your personal space. This page serves purely as a starting point. Feel free to replace it completely or adjust it to your needs. This space is yours.
 
-${widgets.commandButton("Today's entry", "Journal: Today")}
-
 # Recent quick notes
 ${widgets.commandButton("Create quick note", "Quick Note")}
 
