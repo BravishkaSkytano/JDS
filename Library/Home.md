@@ -66,11 +66,11 @@ function home.tiles()
   ]]
   return widget.htmlBlock(dom.div {
     class = "home home-tiles",
-    tile(#openTasks, "open tasks", "index"),
     tile(#journalDays, "journal days", journalDays[1].name),
+    tile(#openTasks, "open tasks", "index"),
     tile(#quickNotes, "quick notes", quickNotes[1].name),
-    tile(finished, "books finished", "Reading List"),
 	tile(wantToRead, "want to read", "Reading List"),
+    tile(finished, "books finished", "Reading List"),
 	tile(abandoned, "abandoned", "Reading List"),
     dom.a {
       class = "home-tile home-tile-wide",
