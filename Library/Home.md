@@ -36,7 +36,7 @@ function home.tiles()
     from p = index.contentPages "book"
     select p
   ]]
-  local reading, finished = "–", tbr = "-", 0
+  local reading, tbr, finished = "–", 0
   for _, b in ipairs(books) do
     if b.status == "reading" then
       reading = b.name
