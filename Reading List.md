@@ -1,3 +1,6 @@
+---
+tags: list
+---
 Every book I’m reading, have read, or want to read, collected from pages tagged `#book`.
 
 ${query[[
