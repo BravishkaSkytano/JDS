@@ -1,4 +1,4 @@
-Sam’s home page: a greeting and a few numbers about his space. The buttons for the things he does every day are built-in command buttons, right on [[index]].
+The widgets and buttons for my homepage, inspired by [a showcase on SilverBullet’s website](https://silverbullet.md/personal).
 
 # Implementation
 ```space-lua
