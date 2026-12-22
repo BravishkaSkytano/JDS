@@ -20,7 +20,7 @@ tag.define {
     type = "object",
     properties = {
       author = schema.string(),
-      status = schema.enum { "to read", "reading", "finished" },
+      status = schema.enum { "to read", "reading", "finished", "abandoned" },
       rating = schema.nullable "number",
     },
   },
@@ -53,11 +53,19 @@ The block below is maintained by the ${widgets.commandButton("Configuration", "C
 -- managed-by: configuration-manager
 -- boot: true
 config.set("workbench.pinnedTags", {"page", "task", "journal"})
-config.set("linkWriteFormat", "shortest")
+config.set("linkWriteFormat", "shortest-suffix")
 config.set("theme", "Library/silverbulletmd/Themes/Paper/Night")
 config.set("journal.prefix", "10-19 Life Admin/11 Me & other living things/ 11.01 Journal/")
 config.set("github.name", "BravishkaSkytano")
 config.set("github.email", "65601594+BravishkaSkytano@users.noreply.github.com")
+config.set("view.defaults", {
+  ["std.spaceTree"] = {
+    dock = "lhs",
+    open = true,
+    width = 260,
+  },
+})
+config.set("sync.documents", true)
 ```
 
 ```space-lua
