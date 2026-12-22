@@ -1,7 +1,7 @@
 ---
 tags: meta/template
-suggestedName: "10-19 Life Admin/11 Me & other living things/ 11.01 Journal/${os.date(\"%Y/%m-%B/%Y-%m-%d\")}"
-confirmName: false
+suggestedName: "${config.get(\"journal.prefix\")}${os.date(\"%Y/%m-%B/%Y-%m-%d\")}"
+confirmName: true
 openIfExists: true
 frontmatter: |
   tags: ${config.get("journal.tag")}
