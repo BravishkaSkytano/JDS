@@ -20,19 +20,6 @@ ${query[[
   select templates.pageItem(p)
 ]]}
 
-# Lists
-${query[[
-  from p = index.contentPages "list"
-  order by p.name
-  select templates.pageItem(p)
-]]}
-
-# People
-${query[[
-  from p = index.contentPages "person"
-  order by p.name select templates.pageItem(p)
-]]}
-
 # [[Ideas]]
 ${query[[
   from p = index.contentPages "idea"
