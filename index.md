@@ -52,6 +52,7 @@ ${query[[
 # Aspiring pages
 ${query[[
   from t = index.aspiringPages()
+  limit 10
   select {
     target = t.name,
     linkedFrom = markdown.link(t.page)
@@ -62,6 +63,7 @@ ${query[[
 ${query[[
   from p = index.contentPages()
   order by p.lastModified desc
+  limit 5
   select templates.pageItem(p)
 ]]}
 
