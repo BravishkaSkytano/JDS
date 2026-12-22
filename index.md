@@ -62,7 +62,7 @@ ${query[[
 ${query[[
   from p = index.contentPages()
   order by p.lastModified desc
-  select templates.fullPageItem(p)
+  select templates.pageItem(p)
 ]]}
 
 # JDex
