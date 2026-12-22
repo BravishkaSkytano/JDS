@@ -105,4 +105,4 @@ ${query[[
 ## 60-69 Crafts & Hobbies
 
 - 61 Fiber arts
-- 62 Patterns, tutorials, & stash inventory
+- 62 Reading
