@@ -52,7 +52,10 @@ ${query[[
 # Aspiring pages
 ${query[[
   from t = index.aspiringPages()
-  select { target = t.name, linkedFrom = t.page }
+  select {
+    target = t.name,
+    linkedFrom = markdown.link(t.page)
+  }
 ]]}
 
 # Recently modified pages
