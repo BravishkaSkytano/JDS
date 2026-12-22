@@ -66,6 +66,7 @@ config.set("view.defaults", {
   },
 })
 config.set("sync.documents", true)
+config.set("journal.template", "Library/Page Templates/Journal")
 ```
 
 ```space-lua
