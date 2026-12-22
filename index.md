@@ -33,7 +33,9 @@ ${query[[
   where not t.done
   order by t.page desc
   limit 3
-  select templates.taskItem(t)
+  select template.new[==[
+    * [ ] [[${page}]]: ${name}
+  ]==](t)
 ]]}
 
 # Aspiring pages
