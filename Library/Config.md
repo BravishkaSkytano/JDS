@@ -46,7 +46,7 @@ The block below is maintained by the ${widgets.commandButton("Configuration", "C
 -- boot: true
 config.set("workbench.pinnedTags", {"page", "task", "journal"})
 config.set("linkWriteFormat", "shortest")
-config.set("theme", "Library/silverbulletmd/Themes/Paper/Light")
+config.set("theme", "Library/silverbulletmd/Themes/Paper/Night")
 config.set("journal.prefix", "10-19 Life Admin/11 Me & other living things/ 11.01 Journal/")
 ```
 
