@@ -5,9 +5,6 @@ ${widgets.commandButton("Quick note", "Quick Note")} ${widgets.commandButton("To
 
 ${home.tiles()}
 
-<grid>
-<cell>
-
 # Journal
 ${query[[
   from p = index.pages "journal"
@@ -15,17 +12,6 @@ ${query[[
   limit 5
   select templates.pageItem(p)
 ]]}
-
-</cell>
-<cell>
-
-
-
-</cell>
-</grid>
-
-# Journal
-
 
 # Projects
 ${query[[
