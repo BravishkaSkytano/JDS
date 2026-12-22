@@ -36,6 +36,14 @@ tag.define {
   name = "person",
   icon = "user",
 }
+
+-- priority: 1
+config.set("journalExplorer", {
+  journalPathPattern = "10-19 Life Admin/11 Me & other living things/ 11.01 Journal/#year#/#month#-#monthname#/#year#-#month#-#day#",
+  snippetStartMarker = "## What's been on your mind?",
+  monthNames  = {"January","February","March","April","May","June","July","August","September","October","November","December"},
+  dayNames    = {"Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"},
+})
 ```
 
 ## Managed by the Workbench
