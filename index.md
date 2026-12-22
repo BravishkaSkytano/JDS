@@ -64,7 +64,10 @@ ${query[[
   from p = index.contentPages()
   order by p.lastModified desc
   limit 5
-  select templates.pageItem(p)
+  select {
+    name = markdown.link(p.name),
+    lastModified = p.lastModified
+  }
 ]]}
 
 # JDex
