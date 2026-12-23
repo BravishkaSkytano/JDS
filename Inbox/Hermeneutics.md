@@ -1,18 +1,17 @@
 ---
-created: 2026-02-11T18:42:45-05:00
+created: 2026-02-11 18:42
 tags:
   - type/theory
   - type/literary-theory
-obsidian-note-status:
-  - colorful:idea
 ---
 
-> [!summary]
+> **note** Summary
 > **Definition:** The theory and methodology of interpretation, especially of texts, concerned with how meaning is understood, communicated, and applied.
 > **Domain:** Philosophy, theology, biblical studies, literary theory
 > **Related Concepts:** [[20231003184215|Exegesis]], [[20231003220312|Eisegesis]], historical-grammatical method, reader-response theory
 > **Key Sources:**
 > **Opposing / Contrasting Ideas:** Interpretive relativism, naïve literalism, postmodern skepticism
+
 
 ## Overview
 
