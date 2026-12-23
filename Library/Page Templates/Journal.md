@@ -1,6 +1,6 @@
 ---
 tags: meta/template
-suggestedName: "${config.get(\"journal.prefix\")}${os.date(\"%Y/%m-%B/%Y-%m-%d\")}"
+suggestedName: "${date.today()}"
 confirmName: true
 openIfExists: true
 frontmatter: |
