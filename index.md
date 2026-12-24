@@ -81,6 +81,12 @@ ${query[[
 - 32 Philosophy & ethics
 - 33 Tech, coding, & emerging tech
 - 34 History & historical figures
+  - 34 History & historical figures
+  34.1 Ancient history
+  34.2 Medieval history
+  34.3 Early modern history
+  34.4 Modern history
+  34.5 Historical figures
 - 35 Science & natural sciences
 - 36 Geography & civilizations
 - 37 Psychology & behavioral sciences
