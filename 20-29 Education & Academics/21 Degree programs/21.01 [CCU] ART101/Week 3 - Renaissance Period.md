@@ -4,19 +4,19 @@
 
 - [[Renaissance]]
 - [[Renaissance man]]
-- [[Classes/ART101/Iconoclasm]]
-- [[Classes/ART101/Humanism]]
-- [[Classes/ART101/Classical]]
-- [[Classes/ART101/Cruciform]]
-- [[Classes/ART101/Etching or Engraving]]
+- [[Iconoclasm]]
+- [[Humanism]]
+- [[Classical]]
+- [[Cruciform]]
+- [[Etching or Engraving]]
 - [[Tempera]]
-- [[Classes/ART101/Florence]]
-- [[Classes/ART101/Oil on canvas]]
+- [[Florence]]
+- [[Oil on canvas]]
 
 ## People to Know
 
 - [[Masaccio]]
-- [[Classes/ART101/Donatello]]
+- [[Donatello]]
 - [[Botticelli]]
 - [[Michelangelo]]
 - [[Raphael]]
@@ -25,8 +25,8 @@
 
 ## Specific Arts to Identify by Sight
 
-- [[Classes/ART101/Florence Cathedral]]
-- [[Classes/ART101/The Last Supper]]
+- [[Florence Cathedral]]
+- [[The Last Supper]]
 - [[Mona Lisa]]
 - [[Pieta]]
 - [[Classes/ART101/David (sculpture)]]

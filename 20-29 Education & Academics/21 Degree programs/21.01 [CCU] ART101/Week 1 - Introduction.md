@@ -2,19 +2,19 @@
 
 ## Terms to Define
 
-- [[archa]]
-- [[Classes/ART101/Classical]]
-- [[Classes/ART101/Hellenistic Period]]
-- [[Classes/ART101/Doric capital]]
-- [[Classes/ART101/Ionic capital]]
-- [[Classes/ART101/Corinthian capital]]
-- [[Classes/ART101/Frieze]]
+- [[archaic]]
+- [[Classical]]
+- [[Hellenistic Period]]
+- [[Doric capital]]
+- [[Ionic capital]]
+- [[Corinthian capital]]
+- [[Frieze]]
 - [[Roman triumphal arch]]
 - [[Pediment]]
-- [[Classes/ART101/Pyramid]]
-- [[Classes/ART101/Ziggurat]]
-- [[Classes/ART101/Kouros]]
-- [[Classes/ART101/Hieroglyphs]]
+- [[Pyramid]]
+- [[Ziggurat]]
+- [[Kouros]]
+- [[Hieroglyphs]]
 - [[Obelisk]]
 
 ## People to Know
