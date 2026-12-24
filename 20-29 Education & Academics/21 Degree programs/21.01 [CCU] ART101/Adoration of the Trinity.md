@@ -1,4 +1,3 @@
-#type/painting
 
 ![cover](https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Albrecht_D%C3%BCrer_-_Adoration_of_the_Trinity_%28Landauer_Altar%29_-_Google_Art_Project.jpg/960px-Albrecht_D%C3%BCrer_-_Adoration_of_the_Trinity_%28Landauer_Altar%29_-_Google_Art_Project.jpg)
 
@@ -14,6 +13,6 @@
 
 Sources:
 
-- [[Classes/ART101 - Visual and Performing Arts]]
+- [[Week 3 - Renaissance Period]]
 - The Annotated Mona Lisa
 - [Adoration of the Trinity - Wikipedia](https://en.wikipedia.org/wiki/Adoration_of_the_Trinity)
