@@ -80,6 +80,12 @@ ${query[[
 - 31 Religion & theology
 - 32 Philosophy & ethics
 - 33 Tech, coding, & emerging tech
+- 34 History & historical figures
+- 35 Science & natural sciences
+- 36 Geography & civilizations
+- 37 Psychology & behavioral sciences
+- 38 Social sciences & politics
+- 39 Reference & interdisciplinary research
 
 ## 40-49 Writing Projects & Craft
 
