@@ -2,7 +2,7 @@
 
 ## Terms to Define
 
-- [[Archaic]]
+- [[archa]]
 - [[Classes/ART101/Classical]]
 - [[Classes/ART101/Hellenistic Period]]
 - [[Classes/ART101/Doric capital]]
