@@ -4,6 +4,8 @@ tags:
   - person/philosopher
 ---
 
+- Born: 384 BC in Stagira, Chalkidiki (northern Greece)
+- Died: 322 BC (aged 61–62) Chalcis, Macedonia
 - Ancient Greek philosopher and polymath
 - Lived during the [[Classical]] period
 - Member of Plato’s Academy in Athens
