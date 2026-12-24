@@ -9,7 +9,7 @@ tags:
 - Member of Plato’s Academy in Athens
 - Tutored Alexander the Great
 - Influenced Judeo-Islamic philosophies and Christian theology
-- 
+- Nicknames include 
 
 > Aristotle's views profoundly shaped medieval scholarship. The influence of his physical science extended from late antiquity and the Early Middle Ages into the Renaissance, and was not replaced systematically until the Enlightenment and theories such as [[Classes/ART101/Classical|Classical]] mechanics were developed. He influenced Judeo-Islamic philosophies during the Middle Ages, as well as [[20260311100618|Christian]] theology, especially the Neoplatonism of the Early Church and the scholastic tradition of the Catholic Church.
 >
