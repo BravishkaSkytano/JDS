@@ -1,4 +1,6 @@
 ---
 tags: person
-aliases: [Pops]
+aliases:
+  - Pops
+  - Abuelo
 ---
