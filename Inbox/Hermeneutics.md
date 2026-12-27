@@ -8,7 +8,7 @@ tags:
 > **note** Summary
 > **Definition:** The theory and methodology of interpretation, especially of texts, concerned with how meaning is understood, communicated, and applied.
 > **Domain:** Philosophy, theology, biblical studies, literary theory
-> **Related Concepts:** [[Exegesis|Exegesis]], [[20231003220312|Eisegesis]], historical-grammatical method, reader-response theory
+> **Related Concepts:** [[Exegesis|Exegesis]], [[Eisegesis|Eisegesis]], historical-grammatical method, reader-response theory
 > **Opposing / Contrasting Ideas:** Interpretive relativism, naïve literalism, postmodern skepticism
 
 

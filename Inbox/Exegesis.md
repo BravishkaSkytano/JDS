@@ -1,14 +1,14 @@
 ---
-tags: 
+tags: long
 date: 2023-10-03
 ---
 
-> [!summary]
+> **note** TLDR;
 > **Definition:** The careful, context-sensitive interpretation of a text that seeks to draw out the author’s intended meaning rather than importing one’s own assumptions.
 > **Domain:** Biblical studies, theology, literary studies, [[_private/theology/hermeneutics/index|Hermeneutics]]
-> **Related Concepts:** [[_private/theology/hermeneutics/index|Hermeneutics]], [[20231003220312|Eisegesis]], historical-grammatical method, authorial intent
+> **Related Concepts:** [[_private/theology/hermeneutics/index|Hermeneutics]], [[Eisegesis|Eisegesis]], historical-grammatical method, authorial intent
 > **Key Sources:**
-> **Opposing / Contrasting Ideas:** [[20231003220312|Eisegesis]], proof-texting, unchecked reader-response
+> **Opposing / Contrasting Ideas:** [[Eisegesis|Eisegesis]], proof-texting, unchecked reader-response
 
 ## Overview
 
