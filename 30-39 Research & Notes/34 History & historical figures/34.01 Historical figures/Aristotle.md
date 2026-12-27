@@ -1,8 +1,8 @@
 ---
-created: 2026-02-13, 15:08
 tags:
   - person/philosopher
 ---
+#person/philosopher
 
 - Born: 384 BC in Stagira, Chalkidiki (northern Greece)
 - Died: 322 BC (aged 61–62) Chalcis, Macedonia
