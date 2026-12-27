@@ -5,4 +5,4 @@ author: Sarah J. Maas
 ---
 
 **Author:** [[Sarah J. Maas]]
-**Series:** ACOTAR #3
+**Series:** [[A Court of Thorns and Roses (ACOTAR)|ACOTAR]] #3
