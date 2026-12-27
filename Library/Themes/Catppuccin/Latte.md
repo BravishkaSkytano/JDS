@@ -1,6 +1,6 @@
 ---
 tags: meta/theme
-displayName: Catppuccin Frappe
+displayName: Catppuccin Latte
 scheme: light
 counterpart: "[[Library/Themes/Catppuccin/Mocha]]"
 ---
@@ -9,32 +9,32 @@ The light half of [[Library/Themes/Catppuccin]].
 ```space-style
 
 :root {
-  --rosewater: #f2d5cf;
-  --flamingo: #eebebe;
-  --pink: #f4b8e4;
-  --mauve: #ca9ee6;
-  --red: #e78284;
-  --maroon: #ea999c;
-  --peach: #ef9f76;
-  --yellow: #e5c890;
-  --green: #a6d189;
-  --teal: #81c8be;
-  --sky: #99d1db;
-  --sapphire: #85c1dc;
-  --blue: #8caaee;
-  --lavender: #babbf1;
-  --text: #c6d0f5;
-  --subtext1: #b5bfe2;
-  --subtext0: #a5adce;
-  --overlay2: #949cbb;
-  --overlay1: #838ba7;
-  --overlay0: #737994;
-  --surface2: #626880;
-  --surface1: #51576d;
-  --surface0: #414559;
-  --base: #303446;
-  --mantle: #292c3c;
-  --crust: #232634;
+  --rosewater: #dc8a78;
+  --flamingo: #dd7878;
+  --pink: #ea76cb;
+  --mauve: #8839ef;
+  --red: #d20f39;
+  --maroon: #e64553;
+  --peach: #fe640b;
+  --yellow: #df8e1d;
+  --green: #40a02b;
+  --teal: #179299;
+  --sky: #04a5e5;
+  --sapphire: #209fb5;
+  --blue: #1e66f5;
+  --lavender: #7287fd;
+  --text: #4c4f69;
+  --subtext1: #5c5f77;
+  --subtext0: #6c6f85;
+  --overlay2: #7c7f93;
+  --overlay1: #8c8fa1;
+  --overlay0: #9ca0b0;
+  --surface2: #acb0be;
+  --surface1: #bcc0cc;
+  --surface0: #ccd0da;
+  --base: #eff1f5;
+  --mantle: #e6e9ef;
+  --crust: #dce0e8;
 }
 
 ::-webkit-scrollbar {
@@ -61,7 +61,7 @@ html {
   --meta-color: var(--peach);
   --meta-subtle-color: var(--sky);
   --subtle-color: var(--sky);
-  --subtle-background-color: var(--surface0);
+  --subtle-background-color: var(--suface0);
   --root-background-color: var(--base);
   --root-color: var(--text);
   --top-color: var(--text);
@@ -113,7 +113,7 @@ html {
   --editor-link-color: var(--link-color);
   --editor-link-url-color: var(--link-color);
   --editor-link-meta-color: var(--meta-subtle-color);
-  --editor-wiki-link-page-background-color: var(--surface1);
+  --editor-wiki-link-page-background-color: var(--suface1);
   --editor-wiki-link-page-color: var(--link-color);
   --editor-wiki-link-page-missing-color: var(--link-missing-color);
   --editor-wiki-link-page-invalid-color: var(--red);
@@ -150,7 +150,7 @@ html {
   --editor-frontmatter-background-color: var(--surface0);
   --editor-frontmatter-color: var(--subtle-color);
   --editor-frontmatter-marker-color: var(--text);
-  --editor-widget-background-color: var(--surface1);
+  --editor-widget-background-color: var(--suface1);
   --editor-task-marker-color: var(--subtle-color);
 }
 #sb-main .cm-textfield {
