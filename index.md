@@ -75,9 +75,48 @@ ${query[[
 - 22 Self-paced programs
 - 23 Course archive & transcripts
 
-## 30-39 Non-Fiction Research & Notes
+## 30-39 Research & Notes
 
 - 31 Religion & theology
+- 31 Religion & Theology
+│
+├── 31.1 Biblical Studies
+│   ├── Old Testament
+│   ├── New Testament
+│   ├── Biblical Languages
+│   └── Biblical Canon
+│
+├── 31.2 Biblical Hermeneutics
+│   ├── Exegesis
+│   ├── Eisegesis
+│   ├── Historical-Grammatical Method
+│   ├── Literary Interpretation
+│   ├── Biblical Typology
+│   └── Textual Criticism
+│
+├── 31.3 Theology & Doctrine
+│   ├── Theology Proper
+│   ├── Christology
+│   ├── Pneumatology
+│   ├── Soteriology
+│   ├── Ecclesiology
+│   └── Eschatology
+│
+├── 31.4 Church History
+│   ├── Early Church
+│   ├── Medieval Church
+│   ├── Reformation
+│   └── Modern Christianity
+│
+├── 31.5 Christian Traditions & Denominations
+│
+├── 31.6 Comparative Religion
+│
+├── 31.7 Spirituality & Religious Practice
+│
+├── 31.8 Apologetics & Religious Philosophy
+│
+└── 31.9 Theologians & Religious Figures
 - 32 Philosophy & ethics
 - 33 Tech, coding, & emerging tech
 - 34 History & historical figures
