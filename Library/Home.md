@@ -75,7 +75,7 @@ function home.tiles()
     select p
   ]]
 
-  local reading, finished, wantToRead, abandoned = "–", 0, 0, 0
+  local reading, wantToRead, finished, paused, abandoned = "–", 0, 0, 0, 0
 
   for _, b in ipairs(books) do
     if b.status == "to read" then
@@ -87,8 +87,8 @@ function home.tiles()
     if b.status == "finished" then
       finished = finished + 1
     end
-    if b.status == "finished" then
-      finished = finished + 1
+    if b.status == "paused" then
+      paused = paused + 1
     end
     if b.status == "abandoned" then
       abandoned = abandoned + 1
@@ -100,9 +100,9 @@ function home.tiles()
     where not t.done
   ]]
 
-  local journalDays = query[[
-    from p = index.pages "journal"
-    order by p.name desc
+  local quotes = query[[
+    from p = index.objects "quote"
+    order by p.text desc
   ]]
 
   local quickNotes = query[[
@@ -113,10 +113,11 @@ function home.tiles()
 
   return widget.htmlBlock(dom.div {
     class = "home home-tiles",
-    tile(#journalDays, "journal days", journalDays[1].name),
+    tile(#quotes, "quotes", "index"),
     tile(#openTasks, "open tasks", "index"),
     tile(#quickNotes, "quick notes", quickNotes[1].name),
     tile(finished, "books finished", "Reading List"),
+    tile(paused, "books paused", "Reading List"),
     tile(abandoned, "books abandoned", "Reading List"),
     tile(wantToRead, "books left to read", "Reading List"),
     dom.a {
