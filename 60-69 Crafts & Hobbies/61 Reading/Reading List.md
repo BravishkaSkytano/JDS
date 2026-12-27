@@ -54,7 +54,7 @@ ${query[[
 
 ${query[[
   from b = index.contentPages("book")
-  where b.status == "reading"
+  where b.status == "to read"
   order by b.rating desc
   select {
     Book = markdown.link(b.name),
