@@ -14,7 +14,4 @@ When she’s modeling, Annabel is the picture of perfection. But her real life i
 
 > “Now tell me what you really thought.” / “I told you. It was interesting.” / “Interesting,” he said, “is not a word.” / “Since when?” / “It’s a placeholder. Something you use when you don’t want to say something else.” #quote
 
-> "It's just … I don't always say what I feel.” / "Why not?”
-> "Because the truth sometimes hurts," I said.
-> "Yeah," he said. "So do lies, though.”
-> #quote
+> "It's just … I don't always say what I feel.” / "Why not?” / "Because the truth sometimes hurts," I said. / "Yeah," he said. "So do lies, though.” #quote
