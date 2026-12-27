@@ -1,24 +1,5 @@
 ---
-date: 2025-11-18
-created: 2025-11-18 14:33
-modified: 2026-03-08T21:39:42-04:00
-book_title: Just Listen
-authors:
-  - "[[Sarah Dessen]]"
-publisher: Penguin
-published: 2008
-pages: 401
-isbn10: 1101128526
-isbn13: 9781101128527
-cover: http://books.google.com/books/content?id=4a6kCAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api
-status: unread
-categories:
-  - "[[Young Adult Fiction]]"
-aliases:
-  - Just Listen
-  - Just Listen by Sarah Dessen
-obsidian-note-status:
-  - colorful:idea
+tags: fiction/romance
 ---
 
 *To find the truth you’ve got to be willing to hear it.*

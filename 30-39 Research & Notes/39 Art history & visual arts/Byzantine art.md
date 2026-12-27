@@ -1,4 +1,3 @@
-#culture/Byzantine #subject/art #architecture
 
 The art and architecture of the [[Byzantine Empire]] is known for its religious themes, gold backgrounds, flat, stylized figures, and mosaics that emphasize spirituality over [[Realism]].
 
