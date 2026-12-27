@@ -8,8 +8,6 @@ status: finished
 
 When she’s modeling, Annabel is the picture of perfection. But her real life is far from perfect. Fortunately, she’s got Owen. He’s intense, music-obsessed, and dedicated to always telling the truth. And most of all, he's determined to make Annabel happy…
 
-## Notes
-
 ## Quotes
 
 > [!quote] Annabel to Owen
