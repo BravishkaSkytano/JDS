@@ -1,11 +1,12 @@
 
 ${home.greeting "Yoela"}
 
+${home.quote()}
+
 ${widgets.commandButton("Quick note", "Quick Note")} ${widgets.commandButton("Today’s journal", "Journal: Today")}
 
 ${home.tiles()}
 
-${home.quote()}
 
 # Journal
 ${query[[

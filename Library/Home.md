@@ -2,19 +2,22 @@ The widgets and buttons for my homepage, inspired by [a showcase on SilverBullet
 
 # Implementation
 ```space-lua
+
 home = {}
 
--- Widget links open pages through editor.navigate, so they work wherever the space is served
+-- Widget links open pages through editor.navigate
 local function go(ref)
   return function()
     editor.navigate(ref)
   end
 end
 
+-- Greeting widget
 function home.greeting(name)
   local hour = tonumber(os.date "%H")
   local part = hour < 12 and "morning" or hour < 18 and "afternoon" or "evening"
   local date = os.date "%A" .. " " .. tonumber(os.date "%d") .. " " .. os.date "%B"
+
   return widget.htmlBlock(dom.div {
     class = "home home-greeting",
     dom.h1 { "Good " .. part .. ", " .. name },
@@ -22,6 +25,31 @@ function home.greeting(name)
   })
 end
 
+-- Random quote widget
+function home.quote()
+  local quotes = query[[
+    from q = index.objects("quote")
+    select q
+  ]]
+
+  if #quotes == 0 then
+    return widget.htmlBlock(dom.div {
+      class = "home home-quote",
+      dom.p { "No quotes found." },
+    })
+  end
+
+  local chosen = quotes[math.random(#quotes)]
+
+  return widget.htmlBlock(dom.div {
+    class = "home home-quote",
+    dom.blockquote {
+      chosen.text,
+    },
+  })
+end
+
+-- Dashboard tile
 local function tile(value, label, page)
   return dom.a {
     class = "home-tile",
@@ -31,12 +59,15 @@ local function tile(value, label, page)
   }
 end
 
+-- Dashboard tiles widget
 function home.tiles()
   local books = query[[
     from p = index.contentPages "book"
     select p
   ]]
+
   local reading, finished, wantToRead, abandoned = "–", 0, 0, 0
+
   for _, b in ipairs(books) do
     if b.status == "reading" then
       reading = b.name
@@ -44,34 +75,38 @@ function home.tiles()
     if b.status == "finished" then
       finished = finished + 1
     end
-	if b.status == "to read" then
-	  wantToRead = wantToRead + 1
-	end
-	if b.status == "abandoned" then
-	  abandoned = abandoned + 1
-	end
+    if b.status == "to read" then
+      wantToRead = wantToRead + 1
+    end
+    if b.status == "abandoned" then
+      abandoned = abandoned + 1
+    end
   end
+
   local openTasks = query[[
     from t = index.tasks()
     where not t.done
   ]]
+
   local journalDays = query[[
     from p = index.pages "journal"
     order by p.name desc
   ]]
+
   local quickNotes = query[[
     from p = index.pages ""
-	where p.name:startsWith("Inbox/")
+    where p.name:startsWith("Inbox/")
     order by p.name desc
   ]]
+
   return widget.htmlBlock(dom.div {
     class = "home home-tiles",
     tile(#journalDays, "journal days", journalDays[1].name),
     tile(#openTasks, "open tasks", "index"),
     tile(#quickNotes, "quick notes", quickNotes[1].name),
     tile(finished, "books finished", "Reading List"),
-	tile(abandoned, "books abandoned", "Reading List"),
-	tile(wantToRead, "books left to read", "Reading List"),
+    tile(abandoned, "books abandoned", "Reading List"),
+    tile(wantToRead, "books left to read", "Reading List"),
     dom.a {
       class = "home-tile home-tile-wide",
       onclick = go(reading),
@@ -101,7 +136,13 @@ end
   margin: 0.1em 0 0;
   color: var(--subtle-color);
 }
-
+.home-quote blockquote {
+  font-style: italic;
+  font-size: 1.15em;
+  border-left: 3px solid var(--ui-accent);
+  padding-left: 1em;
+  margin: 0;
+}
 /* Stat tiles, with a wide “Reading now” tile below them */
 .home-tiles {
   display: grid;
