@@ -1,15 +1,17 @@
-#person/astronomer #person/mathematician #person/astrologer #person/philosopher #person/music-writer #culture/german
+#person/astronomer #person/mathematician #person/astrologer #person/philosopher #person/music-writer
 
-> [!note]
-> **Born–Died:** 27 December 1571 – 15 November 1630
-> **Role / Profession:** astronomer, mathematician, astrologer, natural philosopher and writer on music
-> **Nationality:** Germany
-> **Associated Movements:** [[Scientific Revolution]]
-> **Key Works:** [[🌰 Laws of Planetary Motion]],  Astronomia nova, Harmonice Mundi, and Epitome Astronomiae Copernicanae
+- **Born–Died:** 27 December 1571, Germany – 15 November 1630
+- **Associated Movements:** [[Scientific Revolution]]
+- **Key Works:** [[Laws of Planetary Motion]],  Astronomia nova, Harmonice Mundi, and Epitome Astronomiae Copernicanae
+- Father of...
+  - Modern astronomy
+  - The scientific method
+  - Natural and modern science
+  - Science fiction
+  - Modern optics
+- Influenced [[Isaac Newton]] and his theory of universal gravitation
 
-## Overview
-
-> **Johannes Kepler** (; German: [joˈhanəs ˈkɛplɐ, -nɛs -] ; 27 December 1571 – 15 November 1630) was a German astronomer, mathematician, astrologer, natural philosopher and writer on music. He is a key figure in the 17th-century [[Scientific Revolution]], best known for his [[🌰 Laws of Planetary Motion]], and his books Astronomia nova, Harmonice Mundi, and Epitome Astronomiae Copernicanae, influencing among others [[Isaac Newton]], providing one of the foundations for his theory of universal gravitation. The variety and impact of his work made Kepler one of the founders and fathers of modern astronomy, the scientific method, natural and modern science. He has been described as the "father of science fiction" for his novel Somnium. Kepler was a mathematics teacher at a seminary school in Graz, where he became an associate of Prince Hans Ulrich von Eggenberg. Later he became an assistant to the astronomer Tycho Brahe in Prague, and eventually the imperial mathematician to Emperor Rudolf II and his two successors Matthias and Ferdinand II. He also taught mathematics in Linz, and was an adviser to General Wallenstein.
+> The variety and impact of his work made Kepler one of the founders and fathers of modern astronomy, the scientific method, natural and modern science. He has been described as the "father of science fiction" for his novel Somnium. Kepler was a mathematics teacher at a seminary school in Graz, where he became an associate of Prince Hans Ulrich von Eggenberg. Later he became an assistant to the astronomer Tycho Brahe in Prague, and eventually the imperial mathematician to Emperor Rudolf II and his two successors Matthias and Ferdinand II. He also taught mathematics in Linz, and was an adviser to General Wallenstein.
 >
 > Additionally, he did fundamental work in the field of optics, being named the father of modern optics, in particular for his Astronomiae pars optica. He also invented an improved version of the refracting telescope, the Keplerian telescope, which became the foundation of the modern refracting telescope, while also improving on the telescope design  by [[Galileo Galilei]], who mentioned Kepler's discoveries in his work.
 >
