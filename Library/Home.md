@@ -80,6 +80,21 @@ function home.tiles()
     },
   })
 end
+
+function quotes.random()
+  local quotesList = query[[
+    from q = index.objects("quote")
+    select q
+  ]]
+
+  if #quotesList == 0 then
+    return "No quotes found."
+  end
+
+  local chosen = quotesList[math.random(#quotesList)]
+
+  return chosen.text
+end
 ```
 
 # Style
