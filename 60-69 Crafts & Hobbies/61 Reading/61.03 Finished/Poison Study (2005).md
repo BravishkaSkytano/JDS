@@ -1,5 +1,5 @@
 ---
-tags: book
+tags: book fiction/fantasy fiction/romance
 author: "[[Maria V. Snyder]]"
 status: finished
 series: "[[Poison Study]] #1"
