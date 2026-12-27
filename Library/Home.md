@@ -123,7 +123,7 @@ function home.tiles()
       class = "home-tile home-tile-wide",
       onclick = go(reading),
       dom.span { "Reading now" },
-      dom.em { reading },
+      dom.em { reading:match("[^/]+$") },
     },
   })
 end
