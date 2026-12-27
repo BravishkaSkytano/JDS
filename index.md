@@ -106,5 +106,5 @@ ${query[[
 
 ## 60-69 Crafts & Hobbies
 
-- 61 Fiber arts
-- 62 Reading
+- 61 Reading
+- 62 Fiber arts
