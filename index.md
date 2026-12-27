@@ -5,6 +5,11 @@ ${widgets.commandButton("Quick note", "Quick Note")} ${widgets.commandButton("To
 
 ${home.tiles()}
 
+${query[[
+  from p = index.contentPages()
+  select templates.pageItem(p)
+]]}
+
 # Journal
 ${query[[
   from p = index.pages "journal"
