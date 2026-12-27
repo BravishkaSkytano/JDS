@@ -1,10 +1,4 @@
----
-tags:
-  - person/painter
-  - person/theorist
-  - person/printmaker
-date: "2025-11-03"
----
+#person/painter #person/theorist #person/printmaker
 
 - Born: Nuremberg 1471 / Died: 1528
 - German painter, printmaker, and theorist of the German [[Renaissance]]

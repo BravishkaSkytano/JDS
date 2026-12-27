@@ -1,7 +1,3 @@
----
-tags:
-  - person/philosopher
----
 #person/philosopher
 
 - Born: 384 BC in Stagira, Chalkidiki (northern Greece)
