@@ -52,7 +52,7 @@ function home.quote()
       },
       dom.span {
         class = "home-quote-source",
-        "From: " .. chosen.page,
+        "From: " .. chosen.page:match("[^/]+$"),
       },
     },
   })

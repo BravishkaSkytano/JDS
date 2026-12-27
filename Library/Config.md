@@ -20,7 +20,7 @@ tag.define {
     properties = {
       author = schema.string(),
       series = schema.string(),
-      status = schema.enum { "to read", "reading", "finished", "abandoned" },
+      status = schema.enum { "to read", "reading", "finished", "paused", "abandoned" },
       rating = schema.nullable "number",
     },
   },
