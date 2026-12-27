@@ -61,7 +61,7 @@ html {
   --meta-color: var(--peach);
   --meta-subtle-color: var(--sky);
   --subtle-color: var(--sky);
-  --subtle-background-color: var(--suface0);
+  --subtle-background-color: var(--surface0);
   --root-background-color: var(--base);
   --root-color: var(--text);
   --top-color: var(--text);
@@ -113,7 +113,7 @@ html {
   --editor-link-color: var(--link-color);
   --editor-link-url-color: var(--link-color);
   --editor-link-meta-color: var(--meta-subtle-color);
-  --editor-wiki-link-page-background-color: var(--suface1);
+  --editor-wiki-link-page-background-color: var(--surface1);
   --editor-wiki-link-page-color: var(--link-color);
   --editor-wiki-link-page-missing-color: var(--link-missing-color);
   --editor-wiki-link-page-invalid-color: var(--red);
@@ -150,7 +150,7 @@ html {
   --editor-frontmatter-background-color: var(--surface0);
   --editor-frontmatter-color: var(--subtle-color);
   --editor-frontmatter-marker-color: var(--text);
-  --editor-widget-background-color: var(--suface1);
+  --editor-widget-background-color: var(--surface1);
   --editor-task-marker-color: var(--subtle-color);
 }
 #sb-main .cm-textfield {
