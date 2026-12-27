@@ -6,8 +6,12 @@ ${widgets.commandButton("Quick note", "Quick Note")} ${widgets.commandButton("To
 ${home.tiles()}
 
 ${query[[
-  from p = index.contentPages()
-  select templates.pageItem(p)
+  from q = index.objects("quote")
+  select {
+    text = q.text,
+    page = q.page,
+    tags = q.tags
+  }
 ]]}
 
 # Journal
