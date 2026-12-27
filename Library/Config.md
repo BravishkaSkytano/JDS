@@ -72,6 +72,7 @@ config.set("view.defaults", {
 config.set("sync.documents", true)
 config.set("journal.template", "Library/Page Templates/Journal")
 config.set("theme", "Library/Themes/Catppuccin/Mocha")
+config.set("fonts.editor", "crimson-pro")
 ```
 
 ```space-lua
