@@ -1,9 +1,8 @@
-#person/astronomer #person/physicist #person/engineer #culture/Italian #period/renaissance
+#person/astronomer #person/physicist #person/engineer
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff/lossy-page1-500px-Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff.jpg)
 
-> [!note]
-> **Born–Died:** 15 February 1564 – 8 January 1642
+- **Born–Died:** 15 February 1564 – 8 January 1642
 > **Role / Profession:** astronomer, physicist, engineer; the father of observational astronomy, modern-era classical physics, the scientific method, and modern science.
 > **Nationality:** Italian
 > **Associated Movements:** [[Renaissance]]
@@ -16,11 +15,3 @@
 > Galileo's championing of Copernican heliocentrism (Earth rotating daily and revolving around the Sun) was met with opposition from within the Catholic Church and from some astronomers. The matter was investigated by the Roman Inquisition in 1615, which concluded that heliocentrism was foolish, absurd, and heretical since it contradicted biblical creationism. Galileo later defended his views in Dialogue Concerning the Two Chief World Systems (1632), which appeared to attack Pope Urban VIII and thus alienated both the Pope and the Jesuits, who had both supported Galileo up until this point. He was tried by the Inquisition, found "vehemently suspect of heresy", and forced to recant. He spent the rest of his life under house arrest. During this time, he wrote Two New Sciences (1638), primarily concerning kinematics and the strength of materials, summarizing work he had done around forty years earlier.
 >
 > [Wikipedia](https://en.wikipedia.org/wiki/Galileo%20Galilei)
-
-## Major Contributions
-
-## Influence on My Thinking
-
-## Related Concepts
-
-## Related Works
