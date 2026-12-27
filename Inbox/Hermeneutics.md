@@ -8,7 +8,7 @@ tags:
 > **note** Summary
 > **Definition:** The theory and methodology of interpretation, especially of texts, concerned with how meaning is understood, communicated, and applied.
 > **Domain:** Philosophy, theology, biblical studies, literary theory
-> **Related Concepts:** [[20231003184215|Exegesis]], [[20231003220312|Eisegesis]], historical-grammatical method, reader-response theory
+> **Related Concepts:** [[Exegesis|Exegesis]], [[20231003220312|Eisegesis]], historical-grammatical method, reader-response theory
 > **Opposing / Contrasting Ideas:** Interpretive relativism, naïve literalism, postmodern skepticism
 
 
@@ -23,7 +23,7 @@ It asks questions beneath the text:
 - How does culture shape interpretation?
 - Can we truly understand texts from another time?
 
-If [[20231003184215|Exegesis]] is the craft of building a house, hermeneutics is the architecture blueprint behind it.
+If [[Exegesis|Exegesis]] is the craft of building a house, hermeneutics is the architecture blueprint behind it.
 
 Historically, hermeneutics began as a discipline focused on interpreting Scripture and [[Classes/ART101/Classical|Classical]] texts. Over time, it expanded into philosophy, influencing thinkers like Hans-Georg Gadamer and reshaping conversations about language, history, and understanding itself.
 
