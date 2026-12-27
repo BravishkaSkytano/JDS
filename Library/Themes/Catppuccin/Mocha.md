@@ -72,7 +72,7 @@ html {
   --top-saved-color: var(--green);
   --top-unsaved-color: var(--subtext0);
   --top-loading-color: var(--yellow);
-  --panel-background-color: var(--text);
+  --panel-background-color: var(--surface0);
   --panel-border-color: var(--text);
   --bhs-background-color: var(--text);
   --bhs-border-color: var(--surface2);
