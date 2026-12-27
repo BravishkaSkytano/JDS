@@ -25,6 +25,7 @@ function home.greeting(name)
   })
 end
 
+
 -- Random quote widget
 function home.quote()
   local quotes = query[[
@@ -43,8 +44,16 @@ function home.quote()
 
   return widget.htmlBlock(dom.div {
     class = "home home-quote",
-    dom.blockquote {
-      chosen.text,
+    dom.a {
+      class = "home-quote-link",
+      onclick = go(chosen.page),
+      dom.blockquote {
+        chosen.text,
+      },
+      dom.span {
+        class = "home-quote-source",
+        "From: " .. chosen.page,
+      },
     },
   })
 end
@@ -136,12 +145,31 @@ end
   margin: 0.1em 0 0;
   color: var(--subtle-color);
 }
-.home-quote blockquote {
+.home-quote-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.home-quote-link blockquote {
   font-style: italic;
   font-size: 1.15em;
   border-left: 3px solid var(--ui-accent);
   padding-left: 1em;
   margin: 0;
+}
+
+.home-quote-source {
+  display: block;
+  text-align: right;
+  font-size: 0.85em;
+  opacity: 0.7;
+  margin-top: 0.75em;
+}
+
+.home-quote-link:hover blockquote {
+  color: var(--ui-accent);
 }
 /* Stat tiles, with a wide “Reading now” tile below them */
 .home-tiles {
