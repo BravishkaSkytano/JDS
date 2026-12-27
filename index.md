@@ -63,6 +63,7 @@ ${query[[
 ]]}
 
 # JDex
+![[Tracery]]
 
 ## 10-19 Life Admin
 
