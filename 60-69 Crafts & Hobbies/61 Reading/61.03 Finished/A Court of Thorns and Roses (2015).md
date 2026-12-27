@@ -3,8 +3,6 @@ tags: book fiction/fantasy fiction/romance
 author: "[[Sarah J. Maas]]"
 status: finished
 ---
-**Author:** [[Sarah J. Maas]]
-**Series:** [[A Court of Thorns and Roses (ACOTAR)|ACOTAR]] #1
 
 ![](https://sarahjmaas.com/wp-content/uploads/2023/11/ACOTAR_1-min.jpg)
 

@@ -2,6 +2,7 @@
 tags: book fiction/fantasy fiction/romance
 author: "[[Sarah J. Maas]]"
 status: finished
+series: "[[60-69 Crafts & Hobbies/61 Reading/61.05 Series/A Court of Thorns and Roses (ACOTAR)]] #2"
 ---
 Feyre survived Amarantha’s clutches to return to the Spring Court–but at a steep cost. Though she now has the powers of the High Fae, her heart remains human, and it can’t forget the terrible deeds she performed to save Tamlin’s people.
 
