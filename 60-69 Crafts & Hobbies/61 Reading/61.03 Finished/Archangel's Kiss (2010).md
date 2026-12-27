@@ -35,6 +35,9 @@ They’ve barely begun to understand each other when Raphael receives an invitat
 
 > “Do you think you have the right to give me orders now?”
 > The Archangel of New York, a creature so lethal that part of her feared him even now, lifted the hair off her nape, brushed his lips across her skin. "Of course. You are mine." No hint of humor, nothing but stark possession.
-		  "I don't think you've quite got the hang of this true love thing.
-- “Fathers and mothers,” she found herself saying, “leave their mark, no matter if we’ve known them a lifetime or only a day.”
-- “Sometimes, the scars are what make us who we are.”
+> "I don't think you've quite got the hang of this true love thing.
+> #quote
+
+> “Fathers and mothers,” she found herself saying, “leave their mark, no matter if we’ve known them a lifetime or only a day.” #quote
+
+> “Sometimes, the scars are what make us who we are.” #quote
