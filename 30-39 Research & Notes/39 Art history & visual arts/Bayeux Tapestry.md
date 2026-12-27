@@ -1,0 +1,9 @@
+- Created around 1070
+- Made with linen cloth, wool thread in 10 different natural dyes, and stem and couching stitches
+- Really an embroidery, not a true tapestry
+- 70 meters long
+- 58 scenes tell the story of the Norman Conquest of England in 1066
+- Includes key figures like Harold Godwinson and William, Duke of Normandy
+- Probably commissioned by Bishop Odo of Bayeux, half-brother of William the Conqueror
+- Crafted in Canterbury, England by Anglo-Saxon artisans
+- Still resides in Bayeux, Normandy, France
