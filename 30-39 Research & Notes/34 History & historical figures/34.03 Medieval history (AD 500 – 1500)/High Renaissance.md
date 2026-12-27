@@ -1,0 +1,5 @@
+- 1490--1520
+- Emphasis on [[Classical]] styles
+- Brought about many new artistic techniques
+- Shifted towards the Mannerist style
+- Notable artists include [[Leonardo da Vinci]], [[Michelangelo]], [[Raphael]]
