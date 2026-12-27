@@ -51,11 +51,6 @@ config.set("journalExplorer", {
 })
 ```
 
-## Theme
-
-```space-lua
-```
-
 ## Managed by the Workbench
 The block below is maintained by the ${widgets.commandButton("Configuration", "Configuration: Open")} tab of the Workbench. Prefer editing it there, although simple hand edits should survive.
 
