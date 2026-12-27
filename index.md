@@ -64,13 +64,13 @@ ${query[[
 
 # JDex
 
-![[10-19 Life Admin]]
+
+## 10-19 Life Admin
 
 ## 20-29 Education & Academics
 
 - 21 Degree programs
 - 22 Self-paced programs
-- 23 Course archive & transcripts
 
 ## 30-39 Research & Notes
 
