@@ -14,16 +14,21 @@ Anything you add to the block below is yours, edit freely.
 -- The schema turns a book’s frontmatter into a form with a status picker and a rating.
 tag.define {
   name = "book",
-  tagPage = "Reading List",
   icon = "book",
   schema = {
     type = "object",
     properties = {
       author = schema.string(),
+      series = schema.string(),
       status = schema.enum { "to read", "reading", "finished", "abandoned" },
       rating = schema.nullable "number",
     },
   },
+}
+
+tag.define {
+  name = "series",
+  icon = "library",
 }
 
 tag.define {
