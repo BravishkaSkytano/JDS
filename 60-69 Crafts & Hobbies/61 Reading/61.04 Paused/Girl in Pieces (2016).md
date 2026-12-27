@@ -9,15 +9,24 @@ Every new scar hardens Charlie’s heart just a little more, yet it still hurts 
 
 ## Quotes
 
-- because while I say sadness what I really mean is black hole inside me filled with nails and rocks and broken glass and the words I don’t have anymore. #quote
-- One day a week, on Sundays, no one asks us how we’re feeling and that makes some of us feel lost. Jen S. will say, mockingly, “I am having too many feelings! I need someone to hear my feelings!” #quote
-- My body is on fire all the time, burning me away day and night. I have to cut the black heat out. When I clean myself, wash and mend, I feel better. Cooler inside and calm. Like moss feels, when you get far back in the woods. #quote
-- I’m so lonely in the world I want to peel all of my flesh off and walk, just bone and gristle, straight into the river, to be swallowed, just like my father. #quote
-- whether someone has hurt you or made you feel bad or unworthy or unclean, rather than taking the rational step of realizing that person is an asshole or a psycho and should be shot or strung up and you should stay the fuck away from them, instead we internalize our abuse and begin to blame and punish ourselves and weirdly, once you start cutting or burning or fucking because you feel so shitty and unworthy, your body starts to release this neat-feeling shit called endorphins and you feel so fucking high the world is like cotton candy at the best and most colorful state fair in the world, only bloody and stuffed with infection. #quote
-- once you start self-harming, you can never not be a creepy freak, because your whole body is now a scarred and charred battlefield and nobody likes that on a girl, nobody will love that #quote
-- Sorrysorrysorrysorrysorrysorrysorrysorry. I cut that word out, too, but it keeps growing back, tougher and meaner. #quote
-- OUT. GET IT OUT. CUT IT ALL OUT. #quote
-- I cut because I can’t deal. It’s as simple as that. The world becomes an ocean, the ocean washes over me, the sound of water is deafening, the water drowns my heart, my panic becomes as large as planets. I need release, I need to hurt myself more than the world can hurt me, and then I can comfort myself. #quote
+> because while I say sadness what I really mean is black hole inside me filled with nails and rocks and broken glass and the words I don’t have anymore. #quote
+
+> One day a week, on Sundays, no one asks us how we’re feeling and that makes some of us feel lost. Jen S. will say, mockingly, “I am having too many feelings! I need someone to hear my feelings!” #quote
+
+> My body is on fire all the time, burning me away day and night. I have to cut the black heat out. When I clean myself, wash and mend, I feel better. Cooler inside and calm. Like moss feels, when you get far back in the woods. #quote
+
+> I’m so lonely in the world I want to peel all of my flesh off and walk, just bone and gristle, straight into the river, to be swallowed, just like my father. #quote
+
+> whether someone has hurt you or made you feel bad or unworthy or unclean, rather than taking the rational step of realizing that person is an asshole or a psycho and should be shot or strung up and you should stay the fuck away from them, instead we internalize our abuse and begin to blame and punish ourselves and weirdly, once you start cutting or burning or fucking because you feel so shitty and unworthy, your body starts to release this neat-feeling shit called endorphins and you feel so fucking high the world is like cotton candy at the best and most colorful state fair in the world, only bloody and stuffed with infection. #quote
+
+> once you start self-harming, you can never not be a creepy freak, because your whole body is now a scarred and charred battlefield and nobody likes that on a girl, nobody will love that #quote
+
+> Sorrysorrysorrysorrysorrysorrysorrysorry.
+> I cut that word out, too, but it keeps growing back, tougher and meaner. #quote
+
+> OUT. GET IT OUT. CUT IT ALL OUT. #quote
+>
+> I cut because I can’t deal. It’s as simple as that. The world becomes an ocean, the ocean washes over me, the sound of water is deafening, the water drowns my heart, my panic becomes as large as planets. I need release, I need to hurt myself more than the world can hurt me, and then I can comfort myself. #quote
 - More scars, more damage. A vicious circle: more scars = more shame = more pain. #quote
 - Because when you’re hurt, and someone loves you, they’re supposed to help you, right? When you’re hurt, and someone loves you, they kiss you tenderly, they hold the bottle to your mouth, they stroke your hair with their fingers, right? #quote
 - When I told Casper it felt ugly, do you know what she said? She said, Does IT feel ugly or do YOU feel ugly, Charlie? Because there is a difference, and I want you to think about what that difference might be. It will be integral to your healing.
