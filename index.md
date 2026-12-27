@@ -1,7 +1,7 @@
 
 ${home.greeting "Yoela"}
 
-${widgets.commandButton("Quick note", "Quick Note")} ${widgets.commandButton("Today’s journal", "Journal: Today")}
+${widgets.commandButton("Quick note", "Quick Note")} ${widgets.commandButton("Today’s journal", "Journal: Today")} ${widgets.commandButton("Theme: Select")} ${widgets.commandButton("Theme: Toggle Light/Dark")}
 
 ${home.quote()}
 
