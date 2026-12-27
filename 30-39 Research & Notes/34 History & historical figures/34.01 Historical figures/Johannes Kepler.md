@@ -1,4 +1,8 @@
-#person/astronomer #person/mathematician #person/astrologer #person/philosopher #person/music-writer
+---
+tags: person/astronomer person/mathematician person/astrologer person/philosopher person/music-writer
+aliases:
+  - Kepler
+---
 
 - **Born–Died:** 27 December 1571, Germany – 15 November 1630
 - **Associated Movements:** [[Scientific Revolution]]

@@ -1,4 +1,8 @@
-#person/painter #person/theorist #person/printmaker
+---
+tags: person/painter person/theorist person/printmaker
+aliases:
+  - Durer
+---
 
 - Born: Nuremberg 1471 / Died: 1528
 - German painter, printmaker, and theorist of the German [[Renaissance]]

@@ -1,4 +1,7 @@
-#person/astronomer #person/polyglot #person/mathematician #person/physician #person/scholar #person/translator #person/governor #person/diplomat #person/economist
+---
+tags: person/astronomer person/polyglot person/mathematician person/physician person/scholar person/translator person/governor person/diplomat person/economist
+---
+
 
 - **Born–Died:** February 19, 1473, Royal Prussia – May 24, 1543
 - **Associated Movements:** [[Renaissance]], Copernican Revolution, [[Scientific Revolution]]
