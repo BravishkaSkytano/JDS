@@ -22,21 +22,6 @@ function home.greeting(name)
   })
 end
 
-function home.quote()
-  local quotesList = query[[
-    from q = index.objects("quote")
-    select q
-  ]]
-  
-  if #quotesList == 0 then
-    return "No quotes found."
-  end
-
-  local chosen = quotesList[math.random(#quotesList)]
-
-  return chosen.text
-end
-
 local function tile(value, label, page)
   return dom.a {
     class = "home-tile",
