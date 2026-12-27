@@ -1,9 +1,11 @@
 ---
 tags: meta/theme
-displayName: Mocha
+displayName: Catppuccin Mocha
 scheme: dark
-counterpart: "[[Library/silverbulletmd/Themes/Paper/Night]]"
-fonts:
-  editor: lora
+counterpart: "[[Library/Themes/Catppuccin/Frappe]]"
 ---
-The light half of [[Library/silverbulletmd/Themes/Paper]].
+The dark half of [[Library/Themes/Catppuccin]].
+
+```space-style
+
+```
