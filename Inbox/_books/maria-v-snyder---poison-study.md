@@ -1,31 +1,9 @@
 ---
-description:
-date: 2025-11-18
-created: 2025-11-18 14:26
-modified: 2025-11-18 14:31
-book_title: Poison Study
-authors:
-  - "[[Maria V Snyder]]"
-publisher: Mira Books
-published: 2024
-pages: 0
-isbn10: 778368157
-isbn13: 9780778368151
-cover: http://books.google.com/books/content?id=2dpW0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api
-status: unread
-categories:
-  - "[[Fiction]]"
-rating:
-aliases:
-  - Poison Study
-  - Poison Study by Maria V Snyder
-obsidian-note-status:
-  - colorful:idea
+tags: book
+author: "[[Maria V. Snyder]]"
+status: finished
+series: "[[Poison Study]] #1"
 ---
-
-![cover|150](http://books.google.com/books/content?id=2dpW0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api)
-
-## Notes
 
 ## Quotes
 
