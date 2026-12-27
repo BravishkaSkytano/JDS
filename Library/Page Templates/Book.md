@@ -1,5 +1,5 @@
 ---
-description: A page for a book I want to read; the Reading List picks it up.
+description: A page for a book I want to read
 command: "Book: Add"
 suggestedName: "Untitled Book"
 confirmName: true
@@ -8,5 +8,5 @@ frontmatter: |
   tags: book
   author:
   status: to read
+  series:
 ---
-Why I want to read it: |^|
