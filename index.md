@@ -79,20 +79,12 @@ ${query[[
 
 - 31 Religion & theology
 - 31 Religion & Theology
-│
-├── 31.1 Biblical Studies
-│   ├── Old Testament
-│   ├── New Testament
-│   ├── Biblical Languages
-│   └── Biblical Canon
-│
-├── 31.2 Biblical Hermeneutics
-│   ├── Exegesis
-│   ├── Eisegesis
-│   ├── Historical-Grammatical Method
-│   ├── Literary Interpretation
-│   ├── Biblical Typology
-│   └── Textual Criticism
+  - 31.1 Biblical Studies
+    - Old Testament
+    - New Testament
+    - Biblical Languages
+    - Biblical Canon
+  - 31.2 Biblical Hermeneutics
 │
 ├── 31.3 Theology & Doctrine
 │   ├── Theology Proper
