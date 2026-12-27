@@ -1,5 +1,7 @@
 ---
-tags: fiction/romance
+tags: book fiction/romance
+author: "[[Sarah Dessen]]"
+status: finished
 ---
 
 *To find the truth you’ve got to be willing to hear it.*
