@@ -1,5 +1,4 @@
-#geography/peninsula
-
+---
 > [!note]
 > **Region / Country:'** Primarily modern-day Turkey
 > **Historical Significance:** Crossroads of empires connecting Europe and Asia; central to Greek, Roman, Byzantine, and Ottoman history; major setting for early [[Christianity]]
