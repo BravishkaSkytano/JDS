@@ -78,14 +78,17 @@ function home.tiles()
   local reading, finished, wantToRead, abandoned = "–", 0, 0, 0
 
   for _, b in ipairs(books) do
+    if b.status == "to read" then
+      wantToRead = wantToRead + 1
+    end
     if b.status == "reading" then
       reading = b.name
     end
     if b.status == "finished" then
       finished = finished + 1
     end
-    if b.status == "to read" then
-      wantToRead = wantToRead + 1
+    if b.status == "finished" then
+      finished = finished + 1
     end
     if b.status == "abandoned" then
       abandoned = abandoned + 1
