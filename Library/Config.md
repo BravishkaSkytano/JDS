@@ -67,7 +67,7 @@ config.set("view.defaults", {
   ["std.spaceTree"] = {
     dock = "lhs",
     open = true,
-    width = 260,
+    width = 420,
   },
 })
 config.set("sync.documents", true)

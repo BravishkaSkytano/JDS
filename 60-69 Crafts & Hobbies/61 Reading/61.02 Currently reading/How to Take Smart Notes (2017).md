@@ -1,5 +1,5 @@
 ---
-tags: nonfiction productivity self-help personal-development book
+tags: book nonfiction productivity self-help personal-development
 author: "[[Sönke Ahrens]]"
 status: reading
 ---
