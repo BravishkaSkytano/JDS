@@ -117,8 +117,7 @@ function home.tiles()
     tile(#openTasks, "open tasks", "index"),
     tile(#quickNotes, "quick notes", quickNotes[1].name),
     tile(finished, "books finished", "Reading List"),
-    tile(paused, "books paused", "Reading List"),
-    tile(abandoned, "books abandoned", "Reading List"),
+    tile(paused + abandoned, "books paused / abandoned", "Reading List"),
     tile(wantToRead, "books left to read", "Reading List"),
     dom.a {
       class = "home-tile home-tile-wide",
