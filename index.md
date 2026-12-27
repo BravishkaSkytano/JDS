@@ -85,8 +85,7 @@ ${query[[
     - Biblical Languages
     - Biblical Canon
   - 31.2 Biblical Hermeneutics
-│
-├── 31.3 Theology & Doctrine
+  - 31.3 Theology & Doctrine
 │   ├── Theology Proper
 │   ├── Christology
 │   ├── Pneumatology
