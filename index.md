@@ -5,9 +5,7 @@ ${widgets.commandButton("Quick note", "Quick Note")} ${widgets.commandButton("To
 
 ${home.tiles()}
 
-## Quote of the moment
-
-${quotes.random()}
+${home.quote()}
 
 # Journal
 ${query[[
