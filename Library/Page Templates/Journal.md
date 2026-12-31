@@ -1,5 +1,5 @@
 ---
-tags: meta/template
+tags: meta/template/p
 suggestedName: "${date.today()}"
 confirmName: true
 openIfExists: true
