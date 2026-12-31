@@ -1,6 +1,6 @@
 ---
 tags: meta/template/page
-suggestedName: "${date.today()}/${date.today()}/${date.today()}"
+suggestedName: "${date.today(‘YYYY’)}/${date.today(‘MM-MMMM’)}/${date.today()}"
 confirmName: true
 openIfExists: true
 frontmatter: |
