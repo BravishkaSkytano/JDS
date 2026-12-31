@@ -1,6 +1,6 @@
 ---
-tags: meta/template/p
-suggestedName: "${date.today()}"
+tags: meta/template/page
+suggestedName: "${date.today()}/${date.today()}/${date.today()}"
 confirmName: true
 openIfExists: true
 frontmatter: |
