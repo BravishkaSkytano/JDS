@@ -7,7 +7,11 @@ frontmatter: |
   tags: ${config.get("journal.tag")}
   date: "${date.today()}"
 ---
+<—[[${date.yesterday()}]]
+
 |^|
 
 ## Status Updates
 * 
+
+[[${date.tomorrow()}]] —>
