@@ -47,6 +47,7 @@ ${query[[
 * [[10-19 Life Admin]]
 * [[20-29 Education & Academics]]
 * [[30-39 Research & Notes]]
+* [[40-49 Writing Projects & Craft]]
 
 # Aspiring pages
 ${query[[
@@ -88,8 +89,6 @@ ${query[[
 - 37 Psychology & behavioral sciences
 - 38 Social sciences & politics
 - 39 Reference & interdisciplinary research
-
-## 40-49 Writing Projects & Craft
 
 - 41 Manuscripts & longform
 - 42 Poetry & short stories
