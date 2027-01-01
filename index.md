@@ -32,7 +32,6 @@ ${query[[
 
 # Goals
 
-
 # Tasks
 ${query[[
   from t = index.tasks()
@@ -43,6 +42,11 @@ ${query[[
     * [ ] [[${page}]]: ${name}
   ]==](t)
 ]]}
+
+# JDex
+* [[10-19 Life Admin]]
+* [[20-29 Education & Academics]]
+* [[30-39 Research & Notes]]
 
 # Aspiring pages
 ${query[[
@@ -66,20 +70,14 @@ ${query[[
 ]]}
 
 
-## 10-19 Life Admin
-
 - 11 Me & other living things
 - 12 Where I live & how I get around
 - 13 Money earned, spent, saved, & owed
 - 14 My online life
 - 15 Travel, events, & entertainment
 
-## 20-29 Education & Academics
-
 - 21 Degree programs
 - 22 Self-paced programs
-
-## 30-39 Research & Notes
 
 - 31 Religion & theology
 - 32 Philosophy & ethics
