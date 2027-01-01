@@ -30,6 +30,9 @@ ${query[[
   select templates.pageItem(p)
 ]]}
 
+# Goals
+
+
 # Tasks
 ${query[[
   from t = index.tasks()
@@ -62,7 +65,6 @@ ${query[[
   }
 ]]}
 
-# JDex
 
 ## 10-19 Life Admin
 
